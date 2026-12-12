@@ -1,17 +1,15 @@
 # Quant Finance Portfolio
 
-A collection of five quantitative finance research studies. The implementation, tests, configurations, and development history are kept in a separate private repository.
+Five quantitative finance research projects. **[See what each program does](FUNCTIONALITY.md)** for inputs, behavior, and outputs without the source code.
 
-## Projects
-
-| Study | Research focus |
+| Project | What it investigates |
 |---|---|
-| European options and delta hedging | Compare analytical, tree, and Monte Carlo prices; examine hedge frequency, volatility changes, and trading costs. |
-| Event-driven pairs research | Test a pairs strategy with explicit order timing, transaction costs, and a held-out period. |
-| Synthetic order book and market making | Study queue priority, delayed information, inventory controls, and terminal liquidation. |
-| Cost-aware portfolio construction | Compare allocation methods under covariance estimation error, turnover, and execution costs. |
-| Streaming prediction under regime change | Evaluate online estimators under drift, heavy tails, contaminated labels, and execution costs. |
+| European options and delta hedging | Pricing methods, numerical error, hedge frequency, volatility changes, and trading costs. |
+| Event-driven pairs research | Pair selection, realistic order timing, costs, and performance in a held-out interval. |
+| Synthetic order book and market making | Price-time priority, delayed information, inventory controls, and terminal liquidation. |
+| Cost-aware portfolio construction | Allocation methods, covariance estimation, cash participation, turnover, and costs. |
+| Streaming prediction under regime change | Online estimators, delayed labels, changing data, forecast error, and trading costs. |
 
-These studies use controlled and largely synthetic scenarios to investigate model behavior. They do not claim a demonstrated live trading edge or real-market profitability.
+These are research simulations, primarily using synthetic data. The results do not demonstrate a live trading edge or real-market profitability.
 
-The research reports and underlying result files have not yet been published here. Source code remains private.
+The full implementation, tests, scripts, configurations, and prior development history are in a separate **private** repository. This public repository contains descriptions of the programs and their research scope. Detailed reports, figures, and numerical result files are not yet published here.
